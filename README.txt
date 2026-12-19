@@ -1,12 +1,18 @@
-MEIN BUDGET V1.4.1
-ZIP komplett entpacken. index.html in Edge oder Chrome öffnen.
-Für den PC-Test ist kein Server nötig. Lokale Dateispeicherung hängt vom Browser ab.
-Für iPhone und Offline-Installation: alle App-Dateien gemeinsam über HTTPS bereitstellen (z.B. GitHub Pages), in Safari öffnen, Teilen > Zum Home-Bildschirm. Erst einmal online öffnen. PC-Daten werden nicht automatisch übertragen.
-Startbudget: 100 Euro, Starttag: 1. In Einstellungen anpassen. Budgetänderungen gelten ab dem aktuellen Zeitraum. Starttagänderungen berechnen die gesamte Historie neu. Daten werden in localStorage gespeichert; regelmäßig JSON-Backup exportieren. Keine Bankanbindung oder Datenübertragung.
+MEIN BUDGET V1.6 - CLOUD-SYNC-TESTVERSION
 
-V1.3: Barometer-Markierungen in Einstellungen anpassen. Markierungen werden sofort gespeichert.
+Die bisherige Budget-App mit optionaler Widget-Synchronisierung per HTTPS.
+Cloudflare-URL und WRITE_TOKEN nur in den App-Einstellungen eintragen,
+niemals in den Quellcode. Scriptable benoetigt separat das neue Cloud-Skript
+und READ_TOKEN. Nur eine installierte App als schreibende Quelle einrichten.
 
-Offline-Fix: App online öffnen, in Einstellungen Offline-Status prüfen, dann im Flugmodus testen.
+Nur der zusammengefasste Widget-Stand wird uebertragen; Ausgaben und Notizen
+bleiben im lokalen Speicher. Lokale JSON-Backups weiterhin regelmaessig sichern.
+Keine Weiterleitung zu Scriptable beim Speichern einer Ausgabe.
+Offline-Aenderungen werden beim naechsten Online-Oeffnen nachgesendet.
+Widget-Aktualisierungen bleiben von iOS abhaengig; KV kann verzoegert liefern.
 
+Die bestehende Adresse, Datenstruktur und persoenlichen Ueberraschungen bleiben
+erhalten. Nur mit unveraenderter URL/localStorage-Datenbasis aktualisieren.
+Schluessel sind absichtlich nicht im Budget-Backup enthalten.
 
-V1.5: Optionales Scriptable-Widget. In Einstellungen aktivieren und Widget aktualisieren. Das vorhandene Skript MeinBudget verwendet lokale Daten in Cent. Automatische Übertragung ist standardmäßig aus und kann Scriptable öffnen. iOS bestimmt den Zeitpunkt der Homescreen-Aktualisierung. Deaktivieren stoppt Übertragungen, entfernt aber nicht das Widget oder dessen letzte Daten. Vor dem Update Backup exportieren.
+Einrichtung: separate 00-ANLEITUNG.txt im vollstaendigen Installationspaket.
