@@ -1,4 +1,4 @@
-const CACHE='mein-budget-v1.4.1';
+const CACHE='mein-budget-v1.5';
 const base=self.registration.scope;
 const files=['index.html','app.js','celebration.js','celebration.css','manifest.json','icon.png','icon192.png'];
 const url=f=>new URL(f,base).href;

@@ -7,3 +7,6 @@ Startbudget: 100 Euro, Starttag: 1. In Einstellungen anpassen. Budgetänderungen
 V1.3: Barometer-Markierungen in Einstellungen anpassen. Markierungen werden sofort gespeichert.
 
 Offline-Fix: App online öffnen, in Einstellungen Offline-Status prüfen, dann im Flugmodus testen.
+
+
+V1.5: Optionales Scriptable-Widget. In Einstellungen aktivieren und Widget aktualisieren. Das vorhandene Skript MeinBudget verwendet lokale Daten in Cent. Automatische Übertragung ist standardmäßig aus und kann Scriptable öffnen. iOS bestimmt den Zeitpunkt der Homescreen-Aktualisierung. Deaktivieren stoppt Übertragungen, entfernt aber nicht das Widget oder dessen letzte Daten. Vor dem Update Backup exportieren.
